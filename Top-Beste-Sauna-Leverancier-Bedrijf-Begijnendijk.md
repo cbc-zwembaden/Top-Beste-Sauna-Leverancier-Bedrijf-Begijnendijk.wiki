@@ -1,0 +1,1 @@
+Krijg volledige sauna voordelen en infrarood voordelen met CBC zwembaden. Een van de meest gerenommeerde bedrijf voor [sauna leverancier](https://www.cbc-zwembaden.be/sauna-infraroodcabine/), hammam leverancier, infraroodcabine leverancier, b-intense leverancier, sentiotec leverancier en physiotherm leverancier voor uw wellnessruimte.
